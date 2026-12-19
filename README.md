@@ -17,6 +17,7 @@ Prices as of 2026-12-19T00:31:24Z. Beta markup is 0% and Jarbird is never priced
 | openai/gpt-6.2-sol | 2.00 / 10.00 | 0.80 / 4.00 | 60.0% lower |
 
 Live prices: https://jarbird.com/compare/
+
 Offline CSV diff script: https://elevenyellow.github.io/openrouter-vs-jarbird-live/
 
 ## Setup (base_url = https://jarbird.com/api/v1)
@@ -24,35 +25,10 @@ Offline CSV diff script: https://elevenyellow.github.io/openrouter-vs-jarbird-li
 OpenAI Python SDK:
 
 ```python
-## Guides & Live Data
-
-- [Live OpenRouter vs relay price spreads](https://jarbird.com/compare?utm_source=github&utm_medium=readme&utm_campaign=wave8_oss)
-- [Sign up](https://jarbird.com/app/signup?utm_source=github&utm_medium=readme&utm_campaign=wave8_oss): $5 starter credit on Google sign-in; `chat/completions` only
-- [Public Gist recipes](https://gist.github.com/jarbird-router-ops): Cline/Roo, USDC on Base, ZDR split-lane
-- [Cline / Roo Code: 1-line base URL swap](https://telegra.ph/Cline--Roo-Code-1-Line-Base-URL-Swap-for-Cheaper-Claude--GPT-Calls-12-19)
-- [Paying Claude / OpenAI APIs with USDC on Base](https://telegra.ph/Pay-Claude--OpenAI-APIs-with-USDC-on-Base-No-Card-Required-12-19)
-- [Splitting ZDR private prompts from discounted public traffic on one API key](https://telegra.ph/Splitting-ZDR-Private-Prompts-vs-Discounted-Public-Traffic-on-One-API-Key-12-19)
-- [openrouter-savings-calculator](https://github.com/jarbird-router-ops/openrouter-savings-calculator): CLI to estimate savings from your OpenRouter CSV export
-
-Third-party relays see ordinary prompts. Setting `provider.zdr: true` pins private prompts to OpenRouter.
-
 from openai import OpenAI
 client = OpenAI(base_url="https://jarbird.com/api/v1", api_key="YOUR_JARBIRD_KEY")
 ```
 
-## Guides & Live Data
-
-- [Live OpenRouter vs relay price spreads](https://jarbird.com/compare?utm_source=github&utm_medium=readme&utm_campaign=wave8_oss)
-- - [Sign up](https://jarbird.com/app/signup?utm_source=github&utm_medium=readme&utm_campaign=wave8_oss): $5 starter credit on Google sign-in; `chat/completions` only
-  - - [Public Gist recipes](https://gist.github.com/jarbird-router-ops): Cline/Roo, USDC on Base, ZDR split-lane
-    - - [Cline / Roo Code: 1-line base URL swap](https://telegra.ph/Cline--Roo-Code-1-Line-Base-URL-Swap-for-Cheaper-Claude--GPT-Calls-12-19)
-      - - [Paying Claude / OpenAI APIs with USDC on Base](https://telegra.ph/Pay-Claude--OpenAI-APIs-with-USDC-on-Base-No-Card-Required-12-19)
-        - - [Splitting ZDR private prompts from discounted public traffic on one API key](https://telegra.ph/Splitting-ZDR-Private-Prompts-vs-Discounted-Public-Traffic-on-One-API-Key-12-19)
-          - - [openrouter-savings-calculator](https://github.com/jarbird-router-ops/openrouter-savings-calculator): CLI to estimate savings from your OpenRouter CSV export
-           
-            - Third-party relays see ordinary prompts. Setting `provider.zdr: true` pins private prompts to OpenRouter.
-           
-            - 
 OpenAI Node SDK:
 
 ```js
@@ -82,5 +58,24 @@ Details: https://jarbird.com/safety/
 
 ## Pricing and credit
 
-- $5 starter credit ($50/day pool) via Google sign-in: https://jarbird.com/app/signup
-- Prepaid USDC from $1 on Base, Polygon or Arbitrum ($10 for ETH).
+$5 starter credit ($50/day pool) via Google sign-in: https://jarbird.com/app/signup
+
+Prepaid USDC from $1 on Base, Polygon or Arbitrum ($10 for ETH).
+
+## Guides & Live Data
+
+[Live OpenRouter vs relay price spreads](https://jarbird.com/compare?utm_source=github&utm_medium=readme&utm_campaign=wave8_oss)
+
+[Sign up](https://jarbird.com/app/signup?utm_source=github&utm_medium=readme&utm_campaign=wave8_oss): $5 starter credit on Google sign-in; `chat/completions` only.
+
+[Public Gist recipes](https://gist.github.com/jarbird-router-ops): Cline/Roo, USDC on Base, ZDR split-lane.
+
+[Cline / Roo Code: 1-line base URL swap](https://telegra.ph/Cline--Roo-Code-1-Line-Base-URL-Swap-for-Cheaper-Claude--GPT-Calls-12-19)
+
+[Paying Claude / OpenAI APIs with USDC on Base](https://telegra.ph/Pay-Claude--OpenAI-APIs-with-USDC-on-Base-No-Card-Required-12-19)
+
+[Splitting ZDR private prompts from discounted public traffic on one API key](https://telegra.ph/Splitting-ZDR-Private-Prompts-vs-Discounted-Public-Traffic-on-One-API-Key-12-19)
+
+[openrouter-savings-calculator](https://github.com/jarbird-router-ops/openrouter-savings-calculator): CLI to estimate savings from your OpenRouter CSV export.
+
+Third-party relays see ordinary prompts. Setting `provider.zdr: true` pins private prompts to OpenRouter.
