@@ -79,3 +79,21 @@ Prepaid USDC from $1 on Base, Polygon or Arbitrum ($10 for ETH).
 [openrouter-savings-calculator](https://github.com/jarbird-router-ops/openrouter-savings-calculator): CLI to estimate savings from your OpenRouter CSV export.
 
 Third-party relays see ordinary prompts. Setting `provider.zdr: true` pins private prompts to OpenRouter.
+
+
+
+## Latest Guides (Dec 2026)
+
+Wave 10 Gist: https://gist.github.com/jarbird-router-ops/7176c31ebe6b1cbc1fbfd29835dd730c
+
+https://telegra.ph/OpenRouter-55-Fee--List-Price-Math-Live-Spot-Relay-Spreads-Dec-2026-12-19
+
+https://telegra.ph/1-Line-OpenRouter-Migration-for-Cline-Roo-Code-Aider--LiteLLM--ZDR-Split-12-19
+
+https://telegra.ph/Pay-for-Claude--GPT-63-API-with-USDC-on-Base-Polygon--Arbitrum-1-Minimum-12-19
+
+https://telegra.ph/Cache-Aware-Routing-for-Long-Context-Agent-Loops-Cut-Opus-55--GPT-63-Bills-12-19
+
+Compare: https://jarbird.com/compare/?utm_source=github&utm_medium=readme&utm_campaign=nightshift_w10
+
+Sign up: https://jarbird.com/app/signup?utm_source=github&utm_medium=readme&utm_campaign=nightshift_w10
